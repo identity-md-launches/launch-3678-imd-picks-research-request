@@ -15,3 +15,9 @@ Limits
   goalie is expected, not confirmed; Jarrett Allen and OG Anunoby are day-to-day).
 - NBA lineups, rotation minutes and usage were not obtained; NBA injury point values are stated assumptions.
 - The models are simple (Poisson goals, normal margins) and were not back-tested here.
+
+## Stage 2 — markets specialist
+
+Deliverable: [`specialist-markets.md`](specialist-markets.md). It reuses Stage 1 probabilities, records one-book feed quotes for both sides of moneyline/spread/total markets, converts prices and calculates implied probability and conditional EV, and reports line movement and unresolved source/rule differences.
+
+The quote pages were observed around 2026-12-06 21:37 UTC but expose no underlying quote timestamp; prices and availability were not confirmed directly at DraftKings. Exact settlement rules/jurisdiction remain unresolved, including a potential overtime mismatch for totals. Accordingly all value tiers are point-estimate screens and any actionable decision remains NO BET pending independent price and settlement confirmation. The odds are not blended across books and no final reviewer ran in this stage.
